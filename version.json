@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 2,
-    "versionName": "1.1.0",
-    "notes": "v1.1.0：支持应用内检查更新、一键更新手机 App 与电脑插件、实时同步电脑预设、外链图片预览与复制",
+    "versionCode": 3,
+    "versionName": "1.1.1",
+    "notes": "v1.1.1：修复工作区图片加载漏带 Token 导致 401 空白问题、修复公网/内网模式切换图片地址选择，新增图片加载进度与失败重试按钮",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
-    "version": "1.1.0",
-    "notes": "v1.1.0：支持免限流公开 Release 拉取更新、手机 APK 代理中转下载、任意目录便携运行",
+    "version": "1.1.1",
+    "notes": "v1.1.1：修复重发已有图片或 present 工具展示旧图时未附带图片附件的问题，自动提取回复文本与工具调用中的工作区文件",
     "files": {
       "index.js": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/index.js",
       "package.json": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/package.json",
