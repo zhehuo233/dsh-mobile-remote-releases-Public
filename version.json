@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 5,
-    "versionName": "1.1.3",
-    "notes": "v1.1.3：检查更新与 APK 下载完全独立直连 GitHub（无需连接电脑）；安装包自动持久化保存到 Download/DeepSeekHarness/ 并自动复用，后台切回可直接点「立即安装」免重下",
+    "versionCode": 6,
+    "versionName": "1.1.4",
+    "notes": "v1.1.4：全屏看图升级 120 秒长超时与加载/重试提示；存相册与文件下载改为流式写入并显示实时进度条；接入系统切网监听 + 内外网并行探测 + 请求失败自动切换重试",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
