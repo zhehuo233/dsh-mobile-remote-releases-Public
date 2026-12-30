@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 3,
-    "versionName": "1.1.1",
-    "notes": "v1.1.1：修复工作区图片加载漏带 Token 导致 401 空白问题、修复公网/内网模式切换图片地址选择，新增图片加载进度与失败重试按钮",
+    "versionCode": 4,
+    "versionName": "1.1.2",
+    "notes": "v1.1.2：修复安装新版后界面仍显示旧版本号的问题、为 APK 下载新增 180 秒长超时与实时进度条/MB 显示",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
