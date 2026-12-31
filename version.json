@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 6,
-    "versionName": "1.1.4",
-    "notes": "v1.1.4：全屏看图升级 120 秒长超时与加载/重试提示；存相册与文件下载改为流式写入并显示实时进度条；接入系统切网监听 + 内外网并行探测 + 请求失败自动切换重试",
+    "versionCode": 7,
+    "versionName": "1.1.5",
+    "notes": "v1.1.5：发消息支持断网/VPN 阻塞内网时自动切公网重试（5 秒快速超时）；切后台断流自动重连并同步电脑端完整回复不丢对话；切回前台自动刷新当前会话并感知 VPN 开关切网",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
