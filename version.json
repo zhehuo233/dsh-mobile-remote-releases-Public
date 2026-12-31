@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 8,
-    "versionName": "1.1.6",
-    "notes": "v1.1.6：彻底修复切后台触发 Software caused connection abort 报错的问题——后台断流不再直接报错，切回前台自动重连并无缝同步电脑端完整回复（最长等待 2 分钟）",
+    "versionCode": 9,
+    "versionName": "1.1.7",
+    "notes": "v1.1.7：聊天框内图片改为按原比例完整显示（不再固定 180dp 裁切），横图、竖图、长图在对话框里直接就能看全，点击仍可全屏缩放查看原图",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
