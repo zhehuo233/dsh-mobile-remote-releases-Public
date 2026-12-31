@@ -6,8 +6,8 @@
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
-    "version": "1.1.1",
-    "notes": "v1.1.1：修复重发已有图片或 present 工具展示旧图时未附带图片附件的问题，自动提取回复文本与工具调用中的工作区文件",
+    "version": "1.1.2",
+    "notes": "v1.1.2：过滤桌面端内部空会话与幽灵“已恢复会话”，会话列表只显示真实对话；增强手机切后台断流时电脑端继续落盘保存回复的稳定性",
     "files": {
       "index.js": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/index.js",
       "package.json": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/package.json",
