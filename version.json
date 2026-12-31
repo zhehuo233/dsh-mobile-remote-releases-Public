@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 7,
-    "versionName": "1.1.5",
-    "notes": "v1.1.5：发消息支持断网/VPN 阻塞内网时自动切公网重试（5 秒快速超时）；切后台断流自动重连并同步电脑端完整回复不丢对话；切回前台自动刷新当前会话并感知 VPN 开关切网",
+    "versionCode": 8,
+    "versionName": "1.1.6",
+    "notes": "v1.1.6：彻底修复切后台触发 Software caused connection abort 报错的问题——后台断流不再直接报错，切回前台自动重连并无缝同步电脑端完整回复（最长等待 2 分钟）",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
