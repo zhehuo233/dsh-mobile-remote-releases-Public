@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 12,
-    "versionName": "1.1.10",
-    "notes": "v1.1.10：全面适配沉浸式 Edge-to-Edge 状态栏与底部手势导航条——状态栏与底部导航栏彻底透明融入 App 界面色彩，去除底部多余白条，状态栏文字图标与底部上滑条随浅色/深色主题自动切换黑白对比色，并同步优化键盘弹出避让",
+    "versionCode": 13,
+    "versionName": "1.1.11",
+    "notes": "v1.1.11：1. 点进对话直接定位到最底部（无从头滑动动画），且上翻查看历史时流式输出不再强制拽回底部；2. 新增参考主流聊天软件设计的极简悬浮「回到顶部 / 回到底部」小圆钮（平时自动隐藏不占空间，仅在离开顶部/底部时淡入显示）",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
