@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 14,
-    "versionName": "1.1.12",
-    "notes": "v1.1.12：1. 取消底部独立的「对话」页签，将对话收拢进「会话」页签（底部精简为会话 / 图片·文件 / 设置三栏）；2. 进入具体对话后自动隐藏底部导航栏，底部只保留输入框；3. 接入二级页面系统返回拦截（BackHandler）：在对话内侧滑或按返回键回到「会话」列表，在文件子目录返回上一级，仅在一级页签才退出到桌面",
+    "versionCode": 15,
+    "versionName": "1.1.13",
+    "notes": "v1.1.13（需同步更新桌面端插件至 v1.1.4）：1. 同步获取电脑端全部真实历史对话，按最近活跃时间倒序排列并显示时间与电脑端原名；2. 完整读取电脑端对话历史（含思考链路、工具调用与附件），默认加载最近 30 条并支持顶部点击「加载更早的对话」无跳动分页回溯；3. 支持在会话列表或对话顶栏重命名对话并同步回电脑端",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
-    "version": "1.1.3",
-    "notes": "v1.1.3：取消服务端 5 分钟/10 分钟长任务截断超时并增加 15 秒 SSE 心跳保活；修复多步工具调用间正文覆盖截断问题；暴露 activeTurn 实时进度；新增思考链路提取与工具调用去噪合并",
+    "version": "1.1.4",
+    "notes": "v1.1.4：接入电脑端原生 session_projcache 与 zstd 压缩会话日志，支持全量同步电脑端全部对话列表（按时间倒序+同步原名+自动过滤空会话）、分页读取完整历史对话记录，以及新增重命名接口并双向同步回电脑端",
     "files": {
       "index.js": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/index.js",
       "package.json": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/package.json",
