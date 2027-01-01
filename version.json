@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 10,
-    "versionName": "1.1.8",
-    "notes": "v1.1.8：修复电脑端长任务在手机端被截断的问题（支持持续实时进度同步、切后台/重进会话自动接续）；新增默认自动折叠的「思考链路与工具调用」卡片，点击按需展开查看，告别聊天框刷屏",
+    "versionCode": 11,
+    "versionName": "1.1.9",
+    "notes": "v1.1.9：修复打开旧对话时因历史消息缺少 thinking/tool.id 字段触发 Gson 空指针闪退的问题，100% 向下兼容所有旧会话记录",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
