@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 15,
-    "versionName": "1.1.13",
-    "notes": "v1.1.13（需同步更新桌面端插件至 v1.1.4）：1. 同步获取电脑端全部真实历史对话，按最近活跃时间倒序排列并显示时间与电脑端原名；2. 完整读取电脑端对话历史（含思考链路、工具调用与附件），默认加载最近 30 条并支持顶部点击「加载更早的对话」无跳动分页回溯；3. 支持在会话列表或对话顶栏重命名对话并同步回电脑端",
+    "versionCode": 16,
+    "versionName": "1.1.14",
+    "notes": "v1.1.14（需同步重启电脑端加载插件 v1.1.5）：1. 全面升级纯净无紫调现代 UI：悬浮毛玻璃胶囊底栏 + 同款纯白胶囊对话输入框 + 纯白圆角会话卡片；2. 还原电脑端/Gemini 对话排版：清爽无重框阅读流、真实列表小圆点(•/◦)、行内代码胶囊、图片在段落原位展开预览、行内蓝色文件标签与文末默认折叠的文件卡片；3. 会话列表新增顶部搜索与按工作区目录分组折叠；4. 新增启动静默检测更新红点提示；5. 输入框底栏支持切换模型与思考强度",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
-    "version": "1.1.4",
-    "notes": "v1.1.4：接入电脑端原生 session_projcache 与 zstd 压缩会话日志，支持全量同步电脑端全部对话列表（按时间倒序+同步原名+自动过滤空会话）、分页读取完整历史对话记录，以及新增重命名接口并双向同步回电脑端",
+    "version": "1.1.5",
+    "notes": "v1.1.5：修复 Electron 内置 Node 缺少 zlib.zstdDecompressSync 导致电脑端会话消息读取为空的问题（接入原生 sessionPersistence.readStoredLog + 系统 Node zstd 三级兜底解码）；新增模型列表与思考强度读写接口（/api/modes + /api/model）",
     "files": {
       "index.js": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/index.js",
       "package.json": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/package.json",
