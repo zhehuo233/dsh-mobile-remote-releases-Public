@@ -6,8 +6,8 @@
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
-    "version": "1.1.7",
-    "notes": "v1.1.7：修复 Electron 进程拉起系统 node.exe 解压 .zstd 时继承 NODE_OPTIONS/ELECTRON_RUN_AS_NODE 导致子进程崩溃、历史消息仍为空的问题；/api/update/check 增加防缓存时间戳；新增 /api/debug/decode 诊断接口",
+    "version": "1.1.8",
+    "notes": "v1.1.8：根治电脑端历史会话为空的问题！实测 DSH 内置 Node v24.21.0 的 zlib.zstdDecompressSync 遇到多帧拼接的 .v4.jsonl.zstd 时只解压第 1 帧（仅含 1 行会话头）即停止；现已内置原生多帧 zstd 分帧解压器（28 B5 2F FD 帧边界逐帧解码），无需外部依赖，5-35ms 完整还原全部历史消息",
     "files": {
       "index.js": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/index.js",
       "package.json": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/package.json",
