@@ -1,13 +1,13 @@
 {
   "android": {
-    "versionCode": 16,
-    "versionName": "1.1.14",
-    "notes": "v1.1.14（需同步重启电脑端加载插件 v1.1.5）：1. 全面升级纯净无紫调现代 UI：悬浮毛玻璃胶囊底栏 + 同款纯白胶囊对话输入框 + 纯白圆角会话卡片；2. 还原电脑端/Gemini 对话排版：清爽无重框阅读流、真实列表小圆点(•/◦)、行内代码胶囊、图片在段落原位展开预览、行内蓝色文件标签与文末默认折叠的文件卡片；3. 会话列表新增顶部搜索与按工作区目录分组折叠；4. 新增启动静默检测更新红点提示；5. 输入框底栏支持切换模型与思考强度",
+    "versionCode": 17,
+    "versionName": "1.1.15",
+    "notes": "v1.1.15（配套插件 v1.1.7）：1. 修复“仅插件更新时手机端检测不到”的问题：拉取 version.json 增加防缓存参数，改为连上电脑后直接读取本地 /api/health 插件版本号并在手机端实时比对，即使 App 没发新版也会正常亮起红点并支持一键更新电脑插件；2. 配合插件 v1.1.7 清理 Electron 继承环境变量后彻底修复电脑端 .zstd 历史会话解压同步",
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
-    "version": "1.1.6",
-    "notes": "v1.1.6：修复 sessionPersistence.readStoredLog 返回空结果时截断 zstd 兜底解码导致历史消息为空的问题（改为优先原生/系统 Node 异步解压 .zstd，过滤内部 system-reminder/时间注入气泡，且空结果不污染缓存）；修复 /api/modes 模型列表为空的问题",
+    "version": "1.1.7",
+    "notes": "v1.1.7：修复 Electron 进程拉起系统 node.exe 解压 .zstd 时继承 NODE_OPTIONS/ELECTRON_RUN_AS_NODE 导致子进程崩溃、历史消息仍为空的问题；/api/update/check 增加防缓存时间戳；新增 /api/debug/decode 诊断接口",
     "files": {
       "index.js": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/index.js",
       "package.json": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/package.json",
