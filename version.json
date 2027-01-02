@@ -6,8 +6,8 @@
     "apkUrl": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/dsh-mobile-remote.apk"
   },
   "plugin": {
-    "version": "1.1.5",
-    "notes": "v1.1.5：修复 Electron 内置 Node 缺少 zlib.zstdDecompressSync 导致电脑端会话消息读取为空的问题（接入原生 sessionPersistence.readStoredLog + 系统 Node zstd 三级兜底解码）；新增模型列表与思考强度读写接口（/api/modes + /api/model）",
+    "version": "1.1.6",
+    "notes": "v1.1.6：修复 sessionPersistence.readStoredLog 返回空结果时截断 zstd 兜底解码导致历史消息为空的问题（改为优先原生/系统 Node 异步解压 .zstd，过滤内部 system-reminder/时间注入气泡，且空结果不污染缓存）；修复 /api/modes 模型列表为空的问题",
     "files": {
       "index.js": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/index.js",
       "package.json": "https://github.com/zhehuo233/dsh-mobile-remote-releases-Public/releases/latest/download/package.json",
